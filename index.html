@@ -4,10 +4,106 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Desarrollo Web</title>
+    <style>
+        :root { --cafe:#3b2f26; --verde:#5fae2e; --turquesa:#1b9aaa; --amarillo:#f5c022; --fondo:#f3f8fa; }
+        * { box-sizing: border-box; }
+        body { margin:0; font-family: Verdana, Geneva, sans-serif; color:var(--cafe); background:var(--fondo); line-height:1.7; }
+        header { background:var(--turquesa); color:#fff; padding:28px 20px 16px; text-align:center; }
+        header h1 { margin:0; font-size:2.6rem; }
+        header h2 { margin:8px auto; font-size:1.1rem; font-weight:normal; max-width:700px; }
+        header h3 { margin:6px 0 14px; font-size:.95rem; font-weight:normal; opacity:.9; }
+        nav { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+        nav a { color:#fff; text-decoration:none; padding:8px 16px; border-radius:20px; border:2px solid #fff; }
+        nav a:hover, nav a:focus { background:var(--amarillo); border-color:var(--amarillo); color:var(--cafe); }
+        .contenedor { max-width:1050px; margin:0 auto; padding:20px; display:grid; grid-template-columns:2fr 1fr; gap:24px; }
+        main section, aside, article { background:#fff; border-radius:10px; padding:20px 24px; margin-bottom:20px; box-shadow:0 2px 6px rgba(0,0,0,.08); }
+        h2 { color:var(--turquesa); margin-top:0; }
+        main img { max-width:100%; height:auto; border-radius:8px; }
+        article { box-shadow:none; border-left:5px solid var(--verde); background:var(--fondo); padding:10px 16px; margin-bottom:12px; }
+        article h3 { margin:0; color:var(--cafe); }
+        iframe { width:100%; aspect-ratio:16/9; border:0; border-radius:8px; }
+        aside { border-top:5px solid var(--amarillo); align-self:start; }
+        a { color:var(--turquesa); }
+        footer { background:var(--cafe); color:#fff; text-align:center; padding:18px; }
+        @media (max-width:800px) { .contenedor { grid-template-columns:1fr; } }
+    </style>
 </head>
 <body>
-    <h1>EcoPuntos</h1>
-    <h2>Plataforma web para localizar puntos de reciclaje y llevar el registro del material reciclado por cada usuario</h2>
-    <h3>Desarrollado por Ángel Gabriel Escobar Quezada</h3>
+    <header>
+        <h1>EcoPuntos</h1>
+        <h2>Plataforma web para localizar puntos de reciclaje y llevar el registro del material reciclado por cada usuario</h2>
+        <h3>Desarrollado por Ángel Gabriel Escobar Quezada</h3>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#quienes-somos">Quiénes Somos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="contenedor">
+        <main>
+            <section id="inicio">
+                <h2>Inicio</h2>
+                <p>Bienvenido a EcoPuntos, la plataforma que te ayuda a reciclar de forma fácil y organizada. Encuentra el punto de reciclaje más cercano, registra lo que reciclas y conoce el impacto positivo que generas en tu ciudad.</p>
+                <iframe src="https://www.youtube.com/embed/oDkbJ6NdHP4" title="Video sobre reciclaje" allowfullscreen></iframe>
+            </section>
+
+            <section id="quienes-somos">
+                <h2>Quiénes Somos</h2>
+                <p>EcoPuntos es un proyecto de plataforma web creado con el objetivo de fomentar la cultura del reciclaje en Santo Domingo, Ecuador. Nuestra idea nace de una necesidad sencilla: muchas personas desean reciclar, pero no saben dónde entregar sus materiales ni cómo medir el aporte que realizan. Por eso, EcoPuntos reúne en un solo lugar un mapa con los puntos de reciclaje disponibles y un registro personal del material reciclado por cada usuario.</p>
+                <p>Con esta herramienta, cada ciudadano puede llevar el control de las botellas, el papel, el cartón y otros residuos que entrega, ver sus estadísticas y obtener recompensas por su compromiso. Creemos que los pequeños hábitos, repetidos por muchas personas, ayudan a reducir la contaminación y a cuidar el planeta. Nuestra meta es que reciclar sea una acción cotidiana, accesible y motivadora para toda la comunidad.</p>
+                <img src="ecopuntos.png" alt="Logo de EcoPuntos junto al planeta Tierra con Ecuador resaltado">
+            </section>
+
+            <section id="servicios">
+                <h2>Servicios</h2>
+                <ul>
+                    <li>Mapa de puntos de reciclaje</li>
+                    <li>Registro de material reciclado</li>
+                    <li>Estadísticas por usuario</li>
+                    <li>Recompensas por reciclar</li>
+                </ul>
+                <article>
+                    <h3>Mapa de puntos de reciclaje</h3>
+                    <p>Localiza los centros de acopio más cercanos a ti.</p>
+                </article>
+                <article>
+                    <h3>Registro y estadísticas</h3>
+                    <p>Anota lo que reciclas y revisa tu progreso en el tiempo.</p>
+                </article>
+                <article>
+                    <h3>Recompensas</h3>
+                    <p>Gana beneficios por mantener el hábito de reciclar.</p>
+                </article>
+            </section>
+
+            <section id="contacto">
+                <h2>Contacto</h2>
+                <p>Correo: <a href="mailto:escobarangel060@gmail.com">escobarangel060@gmail.com</a></p>
+                <p>Teléfono: <a href="tel:+593978679176">0978679176</a></p>
+                <p>Dirección: Santo Domingo, Ecuador</p>
+                <p>Redes sociales:
+                    <a href="https://www.facebook.com/GiraReciclaEC/?locale=es_LA" target="_blank" rel="noopener">Facebook</a> |
+                    <a href="https://www.instagram.com/girareciclaec/?hl=es" target="_blank" rel="noopener">Instagram</a>
+                </p>
+            </section>
+        </main>
+
+        <aside>
+            <h2>Consejos de reciclaje</h2>
+            <ul>
+                <li>Separa los residuos en orgánicos, plásticos, papel y vidrio.</li>
+                <li>Enjuaga los envases antes de llevarlos al punto de reciclaje.</li>
+                <li>Aplasta las botellas para que ocupen menos espacio.</li>
+                <li>Mantén el cartón y el papel secos y limpios.</li>
+                <li>Reutiliza frascos y bolsas siempre que puedas.</li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>Ángel Gabriel Escobar Quezada | Desarrollo de Aplicaciones Web | 2026</p>
+    </footer>
 </body>
 </html>
